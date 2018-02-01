@@ -8,4 +8,5 @@ Create Directory/Workspace by command <br>
 "`mkdir workspace`" <br>
 "`cd workspace`" <br>
 **Step 3:**
-Run `ng serve`
+Run `ng serve` command can be `http://localhost:4200/`.
+Now we wil move to basic building blocks of angular called as **components**.
