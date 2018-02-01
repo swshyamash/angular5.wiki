@@ -11,3 +11,5 @@ Create Directory/Workspace by command <br>
 Run `ng serve` command can be `http://localhost:4200/`.
 Now we wil move to basic building blocks of angular called as **components** by using command `ng generate component home`
  ----------- Also install typescript here by checking "tsc -v" command in cmd if it is not available then install using `npm install typescript@next`
+
+Try `npm install --save @angular/cli@latest` if any NullLoggeer Error occurs while generating component
